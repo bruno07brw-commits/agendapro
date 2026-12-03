@@ -1,18 +1,20 @@
 📅 Agenda PRO
-1. Identificação do Aluno
+👨‍🎓 1. Identificação do Aluno
 Número de matrícula: 2509127
 Nome completo: Bruno Henrique
-2. Sobre o Projeto
+📌 2. Sobre o Projeto
 
-O Agenda PRO é um sistema de gerenciamento de agendamentos desenvolvido com o objetivo de facilitar a organização e o controle de compromissos e horários. A aplicação permite cadastrar, visualizar, editar e excluir agendamentos de maneira simples e prática, proporcionando maior organização e eficiência no gerenciamento das atividades.
+O Agenda PRO é um sistema de gerenciamento de agendamentos desenvolvido com o objetivo de facilitar a organização e o controle de compromissos e horários.
 
-Funcionalidades Implementadas
+A aplicação permite cadastrar, visualizar, editar e excluir agendamentos de maneira simples e prática, proporcionando maior organização e eficiência no gerenciamento das atividades.
+
+⚙️ Funcionalidades Implementadas
 Cadastro de agendamentos: permite registrar novos compromissos.
 Visualização de agendamentos: possibilita consultar os compromissos cadastrados.
 Edição de agendamentos: permite atualizar as informações dos compromissos.
 Exclusão de agendamentos: possibilita remover registros cadastrados.
 Gerenciamento de compromissos: facilita a organização e o controle dos agendamentos.
-3. Tecnologias Utilizadas
+💻 3. Tecnologias Utilizadas
 
 O projeto foi desenvolvido utilizando as seguintes tecnologias:
 
@@ -22,27 +24,27 @@ HTML5: utilizado para estruturar as páginas.
 CSS3: utilizado para estilizar e organizar a interface.
 JavaScript: utilizado para adicionar interatividade.
 MySQL: banco de dados utilizado para armazenar as informações.
-4. Como Executar o Projeto
+🚀 4. Como Executar o Projeto
 
-Para executar o Agenda PRO em ambiente local, siga os passos abaixo:
+Para executar o Agenda PRO em ambiente local, siga as instruções abaixo.
 
 Pré-requisitos
 PHP instalado.
 Composer instalado.
 MySQL instalado e configurado.
 Laravel configurado no ambiente.
-Passo a passo
+📥 Passo a passo
 
 1. Clone o repositório:
 
 bash
-git clone LINK_DO_REPOSITORIO
+git clone https://github.com/bruno07brw-commits/agendapro.git
 
 
 2. Acesse a pasta do projeto:
 
 bash
-cd agenda-pro
+cd agendapro
 
 
 3. Instale as dependências:
@@ -83,6 +85,8 @@ php artisan serve
 
 http://127.0.0.1:8000
 
-5. Considerações Finais
+✅ 5. Considerações Finais
 
-O Agenda PRO foi desenvolvido para oferecer uma solução prática e eficiente para o gerenciamento de compromissos. O projeto permitiu aplicar conhecimentos de desenvolvimento web, integração com banco de dados e utilização do framework Laravel.
+O Agenda PRO foi desenvolvido para oferecer uma solução prática e eficiente para o gerenciamento de compromissos.
+
+O projeto permitiu aplicar
